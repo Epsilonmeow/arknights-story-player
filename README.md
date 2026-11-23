@@ -94,4 +94,12 @@
 
 感谢 [SillyTavern](https://github.com/SillyTavern/SillyTavern) 与 [酒馆助手](https://github.com/N0VI028/JS-Slash-Runner) 提供运行环境，感谢《明日方舟》带来的角色与世界。
 
-本项目是玩家制作的非官方同人工具，与鹰角网络、Yostar 无隶属或合作关系。相关游戏素材的版权归原权利人所有，与播放器代码的许可分开处理。项目免费提供，供玩家交流和个人使用，请勿用于售卖整合包、收费分发等商业用途。权利方如有异议，请通过 [Issue](https://github.com/Epsilonmeow/arknights-story-player/issues) 联系，我们会及时处理并移除相关内容。
+本项目是玩家制作的非官方同人工具，与鹰角网络、Yostar 无隶属或合作关系。
+
+## 许可证
+
+本项目的原创播放器代码、安装脚本、开发工具和测试代码采用 [MIT License](LICENSE)。任何人均可依照该许可证使用、修改、分发这些代码，包括用于商业项目。
+
+《明日方舟》的立绘、表情差分、背景、插图、标识及截图中包含的游戏美术归相应权利人所有，不在代码的 MIT 授权范围内。素材来源与使用说明见 [NOTICE.md](NOTICE.md)。
+
+权利方如有异议，请通过 [Issue](https://github.com/Epsilonmeow/arknights-story-player/issues) 联系，我们会及时处理并移除相关内容。
